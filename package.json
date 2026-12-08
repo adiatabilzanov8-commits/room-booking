@@ -1,0 +1,9 @@
+{
+    "name": "room-booking",
+    "version": "1.0.0",
+    "description": "University classroom booking system",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js"
+    }
+}
